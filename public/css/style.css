@@ -1,0 +1,22 @@
+/* public/css/style.css */
+:root{
+  --brand:#0d6efd;
+  --dark:#233647;
+  --light:#f1f5f7;
+}
+*{font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.brand{letter-spacing:.3px}
+.nav-link{font-weight:600}
+.nav-link.active{color:var(--brand)!important}
+.hero{background:var(--light); border-radius:1rem; padding:2rem 2rem}
+.hero-img{max-width:320px}
+.feature-card{border-radius:1rem; transition:transform .2s, box-shadow .2s}
+.feature-card:hover{transform:translateY(-3px); box-shadow:0 12px 24px rgba(0,0,0,.08)}
+.footer{background:#2b3e50}
+.timeline{border-left:4px solid var(--brand); padding-left:1rem}
+.timeline-item{position:relative; margin:1rem 0; padding:0 .5rem}
+.timeline-item::before{content:''; position:absolute; left:-13px; top:.35rem; width:12px; height:12px; background:var(--brand); border-radius:50%}
+.progress{height:.6rem; border-radius:1rem}
+.project-card{border:none; border-radius:1rem; overflow:hidden; box-shadow:0 10px 22px rgba(0,0,0,.06)}
+.project-card img{height:180px; object-fit:cover}
+.badge{border-radius:999px; padding:.5rem .75rem}
